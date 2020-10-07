@@ -17,24 +17,25 @@ int my_strlen(char const *str)
     return(i);
 }
 
-char *my_strncat(char *dest , char  const *src , int nb)
+char *my_strncat(char *dest , char const *src , int nb)
 {
     size_t dest_len = strlen(dest);
     size_t i;
     
-    for (i = 0 ; i < nb && src[i] != '\0'; i++)
+    for (i = 0 ; i < nb && src[i] != '\0' ; i++)
         dest[dest_len + i] = src[i];
     dest[dest_len + i] = '\0';
     
     return dest;
 }
-/*
+
+
 int main()
 {
-    char dest [] = "yop";
-    char src [] = "lol";
-    my_strncat(dest, src, 3);
-    printf("%d\n", dest, src);
+    char dest [] = "Hello";
+    char src [] = "world";
+    my_strncat(dest, src, 2);
+    printf("%s\n", dest, src);
     return 0;
 }
-*/
+
