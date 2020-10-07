@@ -1,9 +1,11 @@
 /*
 ** EPITECH PROJECT, 2020
-** task05
+** task06
 ** File description:
-** task05
+** task06
 */
+
+#include <unistd.h>
 
 void my_putchar(char c)
 {
@@ -21,14 +23,8 @@ int  my_putstr(char const *str)
     }
 }
 
-int main(in
-
-
-
-
-
-my_putstr(argv[i]);
-        i--;
-        my_putchar('\n');
-    }
+int main(int argc, char **argv)
+{
+    
 }
+

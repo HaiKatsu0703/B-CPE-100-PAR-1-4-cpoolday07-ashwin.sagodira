@@ -28,6 +28,7 @@ int main(int argc, char **argv)
             my_putstr(argv[i]);
             my_putchar('\n');
     }
+    return 0;
 }
 
 
