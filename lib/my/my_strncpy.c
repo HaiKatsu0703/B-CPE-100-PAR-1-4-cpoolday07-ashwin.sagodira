@@ -27,20 +27,7 @@ int my_strlen(char const *str)
 
 char *my_strcpy(char *dest , char const *src, int n)
 {
-    int z = my_strlen(src);
-    int i = 0;
-    if (n > (z-1))
-    {
-        dest[i] = '\0';
-        return dest;
-    }
-    while (i < n)
-    {
-        dest[i] = src[i];
-        i = i + 1;
-    }
-    dest[i] = '\0';
-    return (dest);
+    return dest;
 }
 /*
 int main ()
