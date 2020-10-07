@@ -25,7 +25,7 @@ char *my_strcpy(char *dest , char  const *src)
     while(src[a] != '\0')
     {
         dest[a] = src[a];
-        i++;
+        a++;
     }
     while(my_strlen(dest) > my_strlen(src))
     {
