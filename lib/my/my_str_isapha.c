@@ -5,7 +5,7 @@
 ** 
 */
 
-int my_str_isnum(char const *str)
+int my_str_isalpha(char const *str)
 {
     return 0;
 }

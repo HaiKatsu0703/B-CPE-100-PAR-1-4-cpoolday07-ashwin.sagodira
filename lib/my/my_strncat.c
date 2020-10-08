@@ -5,7 +5,7 @@
 ** 
 */
 
-char *mystrncat(char *dest,char const *src, int nb)
+char *my_strncat(char *dest,char const *src, int nb)
 {
     return 0;
 }
